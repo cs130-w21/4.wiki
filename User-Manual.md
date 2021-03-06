@@ -76,8 +76,15 @@ insert image here | insert image here
 
 
 #### Filtering your contacts
+When you don't feel like scrolling through all your contacts you can quickly bypass the struggle by using the search bar. The search bar dynamically updates the contacts listed to align with your search term. This allows you to find a specific contact or find contacts that have a specific role, name, company, etc. 
+
+Search bar | Search results
+--------       | --------
+insert image here | insert image here
 
 #### Logging out
+When you're done viewing, modifying, and adding to your personal network you can easily click the ```Sign Out``` button which takes you back to the login page. 
+
 Click sign out | Back to the drawing board
 --------       | --------
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/logout_1.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/logout_2.png">
