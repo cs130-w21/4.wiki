@@ -36,23 +36,26 @@ When you wish to edit the information you have on a contact, you can do so by fi
 
 Expand a contact | Click pencil icon
 --------       | --------
+insert image here | insert image here
 
 Change contact info | Save your changes
 --------       | --------
+insert image here | insert image here
 
 #### Deleting a contact
 If it's time to burn bridges, or you and a specific contact are drifting apart, then feel free to remove any contact you desire. You can do so by first clicking on the contact you wish to delete. This will expand the contact which allows you to click the trashcan icon to delete it. Note: you cannot retrieve the contacts you delete, make sure you are deleting the correct contact.
 
 Expand a contact | Click trashcan icon
 --------       | --------
+insert image here | insert image here
 
 Delete contact | The contact is no more
 --------       | --------
-
-
+insert image here | insert image here
 
 #### Viewing your contacts
-When it comes to viewing your contacts, you have options.
+When it comes to viewing your contacts, you have options. You can sort your contacts in alphabetical or reverse alphabetical order by their names (first or last), role, company. The first viewing option we will show you is the grid versus list format viewing of contacts. Upon your entrance into the application you will see the default method of viewing your contact is in list format. However, should you wish to change that you can click the ```Grid Format``` button to swap over to grid view. To switch back simply click the ```List Format``` button, and the contacts will be displayed in list format.
+
 Click grid format | Grid format active
 --------       | --------
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/grid_format_1.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/grid_format_clicked.png"><br>
@@ -60,6 +63,17 @@ Click grid format | Grid format active
 Click list format | List format active
 --------       | --------
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/list_format_1.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/list_format_clicked.png">
+
+The second viewing option we will show you is the "Order By" format viewing of contacts. Upon your entrance into the application you will see the default order of your contacts is alphabetical order according to the contacts' first name. To change the order, click the ```Order By``` button. This is open a drop-down menu where you can choose how you want to sort; you can choose to sort by first name, last name, role, and company in alphabetical or reverse alphabetical order. 
+
+Click Order by | Order by clicked
+--------       | --------
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_sort_by.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_sort_by_2.png">
+
+Order by results | Order by results (2)
+--------       | --------
+insert image here | insert image here
+
 
 #### Filtering your contacts
 
