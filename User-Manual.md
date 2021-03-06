@@ -31,8 +31,25 @@ Click save changes | Successful add
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_save_changes.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/good_add.png"><br>
 
 #### Modifying a contact
+When you wish to edit the information you have on a contact, you can do so by first clicking on the contact you wish to change. This will expand the contact which allows you to start the editing process, to actually start the process click the pencil icon and you will enter editing mode.
+
+
+Expand a contact | Click pencil icon
+--------       | --------
+
+Change contact info | Save your changes
+--------       | --------
 
 #### Deleting a contact
+If it's time to burn bridges, or you and a specific contact are drifting apart, then feel free to remove any contact you desire. You can do so by first clicking on the contact you wish to delete. This will expand the contact which allows you to click the trashcan icon to delete it. Note: you cannot retrieve the contacts you delete, make sure you are deleting the correct contact.
+
+Expand a contact | Click trashcan icon
+--------       | --------
+
+Delete contact | The contact is no more
+--------       | --------
+
+
 
 #### Viewing your contacts
 When it comes to viewing your contacts, you have options.
