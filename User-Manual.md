@@ -8,8 +8,6 @@ Network is our web application created for our capstone project. It was done usi
 #### Registering as a new user
 Upon landing on the application (use the hyperlink above), you have the option to log in or register as a new user. If you have used the application before you can skip this step. As a new user you can sign up by clicking the ```Create New Account``` button. Once clicked, a modal will appear that allows for you to enter your first name, last name, email, desired username, and desired password; all fields must be filled. After you register then you will be allowed to 
 
-
-##### Login Page<br>
 Landing page | Sign up
 --------       | --------
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/new_user_login.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/new_user_signup.png"><br>
@@ -23,6 +21,7 @@ From here you are able add a contact, change how you view your contacts, filter 
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/homepage.png">
 
 #### Adding a new contact
+When you wish to add a new contact, you can do so by clicking the ```Add Contact``` button. Once clicked a pop-up modal will appear that has various input fields for the contact you want to add. Note: you do not need to fill all fields, only fill in what you want; we assume the user will update the information later or only wants to basic information on people within their personal network. After filling in the information you have on the contact, click the ```Save Contact``` button. This sends the "add" request to our database. If the add was successful then you will get an alert that says "New contact added to your network!". To close the alert and get back to the homepage click ```OK```.
 Click add contact | Add contact clicked
 --------       | --------
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/add_contact_1.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_add_contact.png"><br>
