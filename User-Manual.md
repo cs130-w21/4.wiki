@@ -6,7 +6,7 @@
 Network is our web application created for our capstone project. It was done using a React JS frontend, a Node JS backend, and a MongoDB database. You can view the application at: [Network - A Personal Network Tracker](https://my-personal-network.herokuapp.com/). However, before you go, it might be helpful to read this manual to have an idea of what our application does, and how you can use it. This manual will serve as a guide in case of confusion while perusing our application.
 
 #### Registering as a new user
-Upon landing on the application (use the hyperlink above), you have the option to log in or register as a new user. If you have used the application before you can skip this step. As a new user you can sign up by clicking the 
+Upon landing on the application (use the hyperlink above), you have the option to log in or register as a new user. If you have used the application before you can skip this step. As a new user you can sign up by clicking the ```Create New Account``` button. Once clicked, a modal will appear that allows for you to enter your first name, last name, email, desired username, and desired password; all fields must be filled. After you register then you will be allowed to 
 
 
 ##### Login Page<br>
@@ -15,8 +15,11 @@ Landing page | Sign up
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/new_user_login.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/new_user_signup.png"><br>
 
 #### Logging in
+Upon landing on the application (use the hyperlink above), you have the option to log in or register as a new user. If you are a registered user, then you can enter your login credentials (username, password) and either click the ```Submit``` button or press the ```enter``` key on your keyboard. Once your login credentials are verified you will be routed to a loading page while your saved contacts are being fetched. The homepage will appear soon after, thus allowing you access to your personal network.
 
 #### The homepage
+From here you are able add a contact, change how you view your contacts, filter your contacts, modify a contact, delete a contact, and sign out. Continue reading to learn more about what you can do in the application.
+
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/homepage.png">
 
 #### Adding a new contact
@@ -27,8 +30,6 @@ Click add contact | Add contact clicked
 Click save changes | Successful add
 --------       | --------
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_save_changes.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/good_add.png"><br>
-
-
 
 #### Modifying a contact
 
