@@ -31,16 +31,22 @@ Click save changes | Successful add
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_save_changes.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/good_add.png"><br>
 
 #### Modifying a contact
-When you wish to edit the information you have on a contact, you can do so by first clicking on the contact you wish to change. This will expand the contact which allows you to start the editing process, to actually start the process click the pencil icon and you will enter editing mode.
+When you wish to edit the information you have on a contact, you can do so by first clicking on the contact you wish to change. This will expand the contact which allows you to start the editing process, to actually start the process click the pencil icon and you will enter editing mode. Upon entering editing mode, change the information as desired, click the ```Save Changes``` button to save changes and close the modal. The contact will be reverted to list format and you will be able to see the updated contact entry. Note: in some cases you may need to refresh the page to get the updated contact, and contact modification is only allowed in list format.
 
 
 Expand a contact | Click pencil icon
 --------       | --------
-insert image here | insert image here
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/expand_contact.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_pencil_icon.png">
 
-Change contact info | Save your changes
+Editing modal | Save your changes
 --------       | --------
-insert image here | insert image here
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/editing_modal.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/save_changes.png">
+
+Updated contact 
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/updated_contact.png">
+
+
+
 
 #### Deleting a contact
 If it's time to burn bridges, or you and a specific contact are drifting apart, then feel free to remove any contact you desire. You can do so by first clicking on the contact you wish to delete. This will expand the contact which allows you to click the trashcan icon to delete it. Note: you cannot retrieve the contacts you delete, make sure you are deleting the correct contact.
@@ -80,7 +86,10 @@ When you don't feel like scrolling through all your contacts you can quickly byp
 
 Search bar | Search results
 --------       | --------
-insert image here | insert image here
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_search_bar.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/search.png">
+
+
+
 
 #### Logging out
 When you're done viewing, modifying, and adding to your personal network you can easily click the ```Sign Out``` button which takes you back to the login page. 
@@ -91,20 +100,26 @@ Click sign out | Back to the drawing board
 
 
 #### For developers: how to build and deploy
-There are two methods of building this application: manually and automatically; we deployed our application with [Heroku](https://heroku.com/) and utilze [Travis CI](https://www.travis-ci.com/) to automatically deploy after it passes our unit tests, which will be shortly explained later. Due to the structure of our project, to manually build and run the application via IDE or CLI you can take the following steps:
+There are threee methods of building this application: by script, manually, and automatically; we deployed our application with [Heroku](https://heroku.com/) and utilze [Travis CI](https://www.travis-ci.com/) to automatically deploy after it passes our unit tests, which will be explained shortly. 
+
+#### Recommended local build
+If you wish to save yourself some effort you can use the shell script "build.sh" (found in the main folder of this repository) to start the application via an IDE or CLI. All you need to do is ensure you are in the main folder, type ```./build.sh```, and you should see a message stating "Node.js server is running on port 4001." And you're done!
+
+#### Second option for local build
+If you wish to manually build and run the application via IDE or CLI you can take the following steps:
 * Ensure you are in the repository (/4)
-* In the main folder, type ```node app.js``` in the command line. This will start the server and allow you to access the application via ```localhost:4001``` in your browser.
+* In the main folder, type ```node app.js``` in the command line. This will start the server via ```localhost:4001``` in your browser.
 * Navigate to the "frontend" folder, then type ```npm run build``` in the command line. This will create an optimized build of the frontend files.
-  * If you only wish to develop within the frontend directory without re-building every change you can simply type the command ```npm start``` in the command line. If you do this, you do not need to start the server. 
-* Open your browser and type ```localhost:4001``` in the search bar and press enter. You should see the application up and running.
+  * If you only wish to develop within the frontend directory without re-building every change you can simply type the command ```npm start``` in the command line. If you do this, you do not need to re-start the server. 
+* Open your browser and type ```localhost:4001``` in the search bar and press enter. You should see the application up and running. <br>
 
-If you wish to build the code automatically all you need to do is either commit code to the repository and a build at [Travis CI](https://www.travis-ci.com/) will start automatically; should the code pass our pre-defined unit tests, then the code will be deployed thanks to the deployment components of the .travis.yml file. If you do not have code to commit then you can navigate to Travis CI, and given you have access to the repository, you will be able to restart the build and the process will then be the same as stated previously.
-
-
-Common errors occuring during the build process (typically in the IDE) can be solved in the following steps:
+Common errors occurring during the build process can be solved in the following steps:
 * In the main folder, type ```rm -rf /node_modules``` in the command line.
 * Then type ```rm package-lock.json``` (DO NOT DELETE ```package.json```!)
-* Finally type ```npm install```. This will update the depedencies and will likely solve compilation problems. 
+* Finally type ```npm install```. This will update the dependencies and will likely solve compilation problems.
+
+#### Recommended deployment build
+If you wish to build the code automatically all you need to do is either commit code to the repository and a  [Travis CI](https://www.travis-ci.com/) build will start automatically; should the code pass our pre-defined unit tests, then the code will be deployed thanks to the deployment components of the .travis.yml file. If you do not have code to commit then you can navigate to Travis CI, and given you have access to the repository, you will be able to restart the build and the process will then be the same as stated previously.
 
 ### Code Authors:
 Erynn Phan<br/>
@@ -113,6 +128,5 @@ Kian Nizrad<br/>
 Matt Dalton<br/>
 Saumya Dedhia<br/>
 Summer Farren
-
 
 
