@@ -13,7 +13,11 @@ Landing page | Sign up
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/new_user_login.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/new_user_signup.png"><br>
 
 #### Logging in
-Upon landing on the application (use the hyperlink above), you have the option to log in or register as a new user. If you are a registered user, then you can enter your login credentials (username, password) and either click the ```Submit``` button or press the ```enter``` key on your keyboard. Once your login credentials are verified you will be routed to a loading page while your saved contacts are being fetched. The homepage will appear soon after, thus allowing you access to your personal network.
+Upon landing on the application (use the hyperlink above), you have the option to log in or register as a new user. If you are a registered user, then you can enter your login credentials (username, password) and either click the ```Login``` button or press the ```enter``` key on your keyboard. Once your login credentials are verified you will be routed to a loading page while your saved contacts are being fetched. The homepage will appear soon after, thus allowing you access to your personal network.
+
+Login fields | Click login
+--------       | --------
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/log_in_1.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_log_in.png"><br>
 
 #### The homepage
 From here you are able add a contact, change how you view your contacts, filter your contacts, modify a contact, delete a contact, and sign out. Continue reading to learn more about what you can do in the application.
@@ -49,15 +53,18 @@ Updated contact
 
 
 #### Deleting a contact
-If it's time to burn bridges, or you and a specific contact are drifting apart, then feel free to remove any contact you desire. You can do so by first clicking on the contact you wish to delete. This will expand the contact which allows you to click the trashcan icon to delete it. Note: you cannot retrieve the contacts you delete, make sure you are deleting the correct contact.
+If it's time to burn bridges, or you and a specific contact are drifting apart, then feel free to remove any contact you desire. You can do so by first clicking on the contact you wish to delete. This will expand the contact which allows you to click the pencil icon to enter editting mode, from there you can click the ```Delete Contact``` button to delete it. Note: you cannot retrieve the contacts you delete, make sure you are deleting the correct contact.
 
-Expand a contact | Click trashcan icon
+Expand a contact | Click pencil icon
 --------       | --------
-insert image here | insert image here
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/choose_contact.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_pencil_delete.png">
 
 Delete contact | The contact is no more
 --------       | --------
-insert image here | insert image here
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_delete.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/deleted.png">
+
+
+
 
 #### Viewing your contacts
 When it comes to viewing your contacts, you have options. You can sort your contacts in alphabetical or reverse alphabetical order by their names (first or last), role, company. The first viewing option we will show you is the grid versus list format viewing of contacts. Upon your entrance into the application you will see the default method of viewing your contact is in list format. However, should you wish to change that you can click the ```Grid Format``` button to swap over to grid view. To switch back simply click the ```List Format``` button, and the contacts will be displayed in list format.
