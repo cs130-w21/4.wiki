@@ -76,9 +76,9 @@ Click Order by | Order by clicked
 --------       | --------
 <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_sort_by.png"> | <img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/click_sort_by_2.png">
 
-Order by results | Order by results (2)
---------       | --------
-insert image here | insert image here
+Order by results
+<img src="https://github.com/cs130-w21/4/blob/master/manual_screenshots/sorted.png">
+
 
 
 #### Filtering your contacts
